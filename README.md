@@ -2,4 +2,4 @@ to start instance on AWS :https://373220261246-k6wo73y7.ap-southeast-2.console.a
 
 full working GitForge:https://main.d3r0gn7yk0dq23.amplifyapp.com/
 
-Developed backend-heavy projects focused on scalable architecture, robust business logic, and efficient data processing
+Developed backend-heavy projects focused on scalable architecture, robust business logic, and efficient data processing.
